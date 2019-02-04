@@ -14,5 +14,5 @@ This is a shared resource that can be used by PLAI group members. It is used by 
 
 ## Helpful stuff
 
-You should run your stuff through conda environments. However, archipelago does not have internet access, so install everything on submit.cs.ubc.ca or newcastle.cs.ubc.ca. Although the CPUs here are a lot more powerful than submit (plai group CPUs), they only have 4 (8 hyperthreads) each. 
+You should run your stuff through conda environments. However, archipelago does not have internet access, so install everything on submit.cs.ubc.ca or newcastle.cs.ubc.ca. Although the CPUs here are a lot more powerful than submit (plai group CPUs), they only have 16 cores total. 
 
