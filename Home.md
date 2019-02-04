@@ -9,7 +9,7 @@ Some of these resources have limited access. Ask Frank if you are not sure wheth
 ## GPUs
 
 There are:
-* [8 GPUS](./PLAI-cluster) (2 on 4-5 machines) - mix of TitanX's and ____.
+* [8 GPUS](./PLAI-cluster#ubc-gpu-cluster) (2 on 4-5 machines) - mix of TitanX's and ____.
 * GPU resources at Canada Compute
 
 ## CPUs
