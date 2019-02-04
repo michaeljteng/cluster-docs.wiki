@@ -1,57 +1,28 @@
-# cluster docs
+# Cluster Docs
+1. [GPUs](#gpus)
+2. [CPUs](#cpus)
+3. [Training](#training)
 
-# Table of Contents
-1. [UBC GPU cluster](#ubc-gpu-cluster)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
+This doc lists all the computing resources available to PLAI group for research. These include: PLAI's GPUs and CPUs at submit.cs.ubc.ca, the UBC CS shared CPU cluster at archipelago.cs.ubc.ca, HPC cluster at Lawrence Berkeley Lab's Cori, and Canada Compute resources. See pages for each resource for more information.
 
-## Example
-## Example2
-## Third Example
+Some of these resources have limited access. Ask Frank if you are not sure whether you can use one of these resources. 
+## GPUs
+
+There are:
+* 8 GPUs (2 on 4-5 machines) - mix of TitanX's and ____. 
+* GPU resources at Canada Compute
+
+## CPUs
+There are:
+* 4x 40-core CPUs 
+* 60 core CPU
+* 300 core CPU 
+* >9000 core CPU HPC compute (limited access)
+* stuff at CC ..
+
+## Training
+
+Some stuff coming soon
 
 
 
-
-## UBC GPU cluster
-
-1. If you want to ssh directly to headnode (for scp-ing or laziness), add this to your `.ssh/config`:
-
-```
-Host remote.cs.ubc.ca       
-    User [username]
-Host submit
-    User [username]
-    ProxyCommand ssh -W %h:%p remote.cs.ubc.ca 22
-```
-
-The gpu queues are 'desktop', 'gpu', and 'gpu-desktop'. They'll have all the stuff you'd expect - nvidia-smi, nvidia-docker. 
-Get an interactive session with:
-```bash
-$ ssh username@remote.cs.ubc.ca
-$ ssh submit
-$ qsub -I -q [desktop/gpu/gpu-week]
-$ [some fancy command]
-```
-The distinction between the queues are most notably the time limit for each - i.e. 1 hour/1 day/1 week respectively. 
-Also, gpu-week grabs one of the machines with TitanX GPUs, and you can use this for long running experiments. 
-
-If you want to run something with missing dependencies, ask Frank or Michael about adding it to the cluster. Alternatively, run things through docker:
-
-```bash
-username@gpu-machine:user-scratch$ nvidia-docker --user some-docker-user --rm -it -v $PWD:/workspace username/some-docker-image:some-tag bash
-some-docker-user@7891fd18edc2:/workspace# [some fancy command]
-```
-Some important tips:
-1. If you need to persist things, like experimental run data or training artifacts, you should mount plai-scratch or some directory in the docker image. The way the cluster machines are set up, you will need a user in the docker image that mirrors your own user on ubc network. As your own user on headnode, run `id -u`. This is the user id associated with your user. In the docker image, you will need to add a user with these same identifying information:
-
-```
-# SOME DOCKERFILE
-FROM ubuntu:16.04
-
-RUN [random docker stuff]
-...
-...
-
-RUN useradd -u 99999 mjteng
-```
-Now, use docker with the created user as normal and things should work, i.e. `nvidia-docker --user [user you just created] ...`
