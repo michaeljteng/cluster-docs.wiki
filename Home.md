@@ -1,11 +1,14 @@
 # Cluster Docs
-1. [GPUs](#gpus)
-2. [CPUs](#cpus)
-3. [Training](#training)
 
 This doc lists all the computing resources available to PLAI group for research. These include: PLAI's GPUs and CPUs at submit.cs.ubc.ca, the UBC CS shared CPU cluster at archipelago.cs.ubc.ca, HPC cluster at Lawrence Berkeley Lab's Cori, and Canada Compute resources. See pages for each resource for more information.
 
 Some of these resources have limited access. Ask Frank if you are not sure whether you can use one of these resources. 
+
+1. [GPUs](#gpus)
+2. [CPUs](#cpus)
+3. [Disk Usage](#disk-usage)
+4. [Training](#training)
+
 ## GPUs
 
 There are:
@@ -19,6 +22,10 @@ There are:
 * [300 core CPU](./archipelago-cluster)
 * Over 9000 core CPU [HPC cluster](./lbl-cori) (limited access)
 * stuff at CC ..
+
+## Disk Usage
+
+Some stuff coming soon
 
 ## Training
 
