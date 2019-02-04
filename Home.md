@@ -14,9 +14,9 @@ There are:
 
 ## CPUs
 There are:
-* 4x 40-core CPUs 
-* 60 core CPU
-* 300 core CPU 
+* [4x 40-core CPUs](./PLAI-cluster#ubc-cpu-cluster) 
+* [60 core CPU](./PLAI-cluster#ubc-cpu-cluster) 
+* [300 core CPU](./archipelago)
 * >9000 core CPU HPC compute (limited access)
 * stuff at CC ..
 
