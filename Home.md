@@ -16,8 +16,8 @@ There are:
 There are:
 * [4x 40-core CPUs](./PLAI-cluster#ubc-cpu-cluster) 
 * [60 core CPU](./PLAI-cluster#ubc-cpu-cluster) 
-* [300 core CPU](./archipelago)
-* >9000 core CPU HPC compute (limited access)
+* [300 core CPU](./archipelago-cluster)
+* Over 9000 core CPU [HPC cluster](./lbl-cori) (limited access)
 * stuff at CC ..
 
 ## Training
