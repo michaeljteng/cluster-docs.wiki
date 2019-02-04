@@ -41,8 +41,19 @@ $ ssh submit
 $ qsub -I -q [desktop/gpu/gpu-week]
 $ [some fancy command]
 ```
-The distinction between the queues are most notably the time limit for each - i.e. 1 hour/1 day/1 week respectively. 
-Also, gpu-week grabs one of the machines with TitanX GPUs, and you can use this for long running experiments. 
+The distinction between the queues are most notably the time limit for each - i.e. 1 hour/1 day/1 week respectively. Also, gpu-week grabs one of the machines with TitanX GPUs, and you can use this for long running experiments. 
+
+You can potentially run things with all the GPUs at once, `qsub -q [queue] -l nodes=chicago+sanjose+...`, but its unclear if this could work. If you figure this out before I get a chance, pls update this doc. 
+
+## UBC CPU cluster
+
+There are 4x 40-core machines called node(a-d) and a fifth 60 core machine called nodee. The 4 40 core machines have MPI installed. Do not ever run a job that grabs nodee + any of the other nodes. 
+
+The queues for the CPUs are laura/nice/parallel. 
+
+laura is used for node0 only. It has 400gb of memory for use and can run jobs for a month. For the other nodes, use nice or parallel. nice is low memory and 10 day max jobs, and parallel is significantly higher memory. Again, it is possible to do:
+
+`qsub -q [nice/parallel] -l nodes=nodea+nodeb+nodec+noded`
 
 ## Docker images
 If you want to run something with missing dependencies, ask Frank or Michael about adding it to the cluster. Alternatively you can run things in a convoluted way through Docker:
