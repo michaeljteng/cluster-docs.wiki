@@ -1,5 +1,19 @@
 # cluster docs
 
+# Table of Contents
+1. [UBC GPU cluster](#UBC)
+2. [Example2](#example2)
+3. [Third Example](#third-example)
+
+## Example
+## Example2
+## Third Example
+
+
+
+
+## UBC GPU cluster
+
 1. If you want to ssh directly to headnode (for scp-ing or laziness), add this to your `.ssh/config`:
 
 ```
@@ -9,8 +23,6 @@ Host submit
     User [username]
     ProxyCommand ssh -W %h:%p remote.cs.ubc.ca 22
 ```
-
-## UBC GPU cluster
 
 The gpu queues are 'desktop', 'gpu', and 'gpu-desktop'. They'll have all the stuff you'd expect - nvidia-smi, nvidia-docker. 
 Get an interactive session with:
