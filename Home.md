@@ -1,7 +1,7 @@
 # cluster docs
 
 # Table of Contents
-1. [UBC GPU cluster](#UBC)
+1. [UBC GPU cluster](#ubc-gpu-cluster)
 2. [Example2](#example2)
 3. [Third Example](#third-example)
 
