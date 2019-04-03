@@ -13,7 +13,7 @@ Some of these resources have limited access. Ask Frank if you are not sure wheth
 
 There are:
 * [8 GPUS](./PLAI-cluster#ubc-gpu-cluster) (2 on 4-5 machines) - mix of TitanX's and ____.
-* GPU resources at Canada Compute
+* Canada Compute [GPUs](./canada-compute)
 
 ## CPUs
 There are:
@@ -21,7 +21,7 @@ There are:
 * [60 core CPU](./PLAI-cluster#ubc-cpu-cluster) 
 * [300 core CPU](./archipelago-cluster)
 * Over 9000 core CPU [HPC cluster](./lbl-cori) (limited access)
-* stuff at CC ..
+* Canada Compute [CPUs](./canada-compute)
 
 ## Disk Usage
 
