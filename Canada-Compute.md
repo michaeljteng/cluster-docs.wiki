@@ -1,4 +1,4 @@
-# Canada compute cluster docs
+1. # Canada compute cluster docs
 
 This doc details the usage of PLAI group's available resources at Candada Compute. If you've never used these, first register at https://ccdb.computecanada.ca/ sponsored by `jav-224-01 , Frank Wood: Faculty, Computer Science, Un. of BC` under the RAPI `jav-224-aa`. The cluster is managed by slurm, unlike the torque/maui commands some of you might be used to. 
 
@@ -20,14 +20,14 @@ TODO: will hopefully have figured out how to get multigpu jobs at some point. th
 
 - `ssh uname@cedar.computecanada.ca`
 - clone your stuff to scratch
-- if it is your first time running something make a python env for it (you should do this on the actual allocation if you want cuda to be installed correctly with e.g. pytorch)
-* `module load python/3.7`
-* `virtualenv --no-download /home/uname/some_env`
-* `source /home/uname/some_env/bin/activate`
-* `pip install torch ... etc`
-- `salloc --time=1:0:0 --account=def-fwood [--gres=gpu:1 | --ntasks=32] --mem=2G`
+- if it is your first time running something make a python env for it (you need to do on headnode)
+1. `module load python/3.7`
+2. `virtualenv --no-download /home/uname/some_env`
+3. `source /home/uname/some_env/bin/activate`
+4. `pip install torch ... etc`
+- To get a job: `salloc --time=1:0:0 --account=def-fwood [--gres=gpu:1 | --ntasks=32] --mem=2G`
 - `module load python/3.7`
-- `source /home/uname/some_env/bin/activate`
+- `source /home/uname/some_env/bin/activate` <- with the stuff you just installed
 - `python agi.py`
 
 Once you understand what to do in the interactive session, you should start using sbatch to submit jobs. 
